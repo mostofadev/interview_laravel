@@ -7,7 +7,6 @@
 
             <form method="POST" action="{{ route('login') }}">
                 @csrf
-
                 <div class="mb-6">
                     <label for="email" class="block text-gray-700 mb-2 font-medium">Email Address</label>
                     <input id="email" type="email" name="email" required autofocus
